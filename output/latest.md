@@ -1,31 +1,30 @@
-# Job Radar shortlist 2026-11-27 (26 new roles; 78 passed filters; 4016 fetched)
+# Job Radar shortlist 2026-12-02 (23 new roles; 75 passed filters; 4010 fetched)
 
-1. [79] VP, Product Marketing & Executive Thought Leadership | Collibra | Remote-India (Remote (Anywhere in the World)) | 2026-11-24 | weworkremotely | https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership
-   Headquarters: Remote, USA Joining Collibra's Marketing Team At Collibra, we believe the next decade of enterprise value will be decided by whether AI can be trusted to act. Agents 
-2. [76] Head of Marketing – Global (SaaS) | Index | Remote-India (India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495555165
-3. [64] Head - Marketing - Payment Gateway - FinTech | HyrMe | Hybrid/Onsite Mumbai (Bangalore, Mumbai) | 2026-11-26 | iimjobs | https://www.iimjobs.com/j/head-marketing-payment-gateway-fintech-12-18-yrs-1748186
-4. [64] Director - Growth Marketing - FinTech | HyrMe | Hybrid/Onsite Mumbai (Bangalore, Mumbai) | 2026-11-26 | iimjobs | https://www.iimjobs.com/j/director-growth-marketing-fintech-10-18-yrs-1748178
-5. [63] Head of Growth | Jobgether | Remote-India (India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495014829
-6. [63] Director, Product Marketing (Contractor) | Glossier | Remote-India (Remote (Anywhere in the World)) | 2026-11-24 | weworkremotely | https://weworkremotely.com/remote-jobs/glossier-director-product-marketing-contractor
-   Headquarters: Remote (USA) About the Role Glossier is seeking an experienced, strategic, and highly collaborative Product Marketing leader to oversee product marketing across our p
-7. [57] Head - Marketing - FMCG | Jaden Executive Search | Hybrid/Onsite Mumbai (Mumbai) | 2026-11-26 | 150-170 LPA | iimjobs | https://www.iimjobs.com/j/head-marketing-fmcg-1748211
-8. [57] Group Head - Marketing Automation | Puretech Digital - A Genesis Company | Hybrid/Onsite Mumbai (Mumbai Metropolitan Region) | 2026-11-24 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494392564
-9. [54] Vice President Marketing | Unicorn India Ventures | Hybrid/Onsite Mumbai (Mumbai Metropolitan Region) | 2026-11-27 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4493858826
-10. [54] Head of Agri Field Marketing & Demand Generation | Paramverse BIO Pvt Ltd | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495024389
-11. [54] Head – Revenue & Growth | INK IN CAPS | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-24 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4492610327
-12. [54] Head Marketing & Growth Enablement | Counselect | Hybrid/Onsite Mumbai (Mumbai, Bengaluru, India) | 2026-11-24 | jobspy:naukri | https://www.naukri.com/job-listings-head-marketing-growth-enablement-counselect-mumbai-bengaluru-10-to-15-years-241126029978
-13. [51] Zydus - Head of Marketing - Respiratory Portfolio | Zydus Lifesciences | Hybrid/Onsite Mumbai (Mumbai) | 2026-11-26 | iimjobs | https://www.iimjobs.com/j/zydus-head-of-marketing-respiratory-portfolio-1748225
-   Pharma
-14. [51] Head of Marketing | Meganet Technologies Global Limited | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4493496964
-15. [51] Head of Marketing, Brand, Social & PR | Uplers | Hybrid/Onsite Mumbai (Mumbai Metropolitan Region) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495521102
-16. [51] Head - Marketing - D2C | Bridge Associates | Hybrid/Onsite Mumbai (Mumbai) | 2026-11-25 | iimjobs | https://www.iimjobs.com/j/head-marketing-d2c-1747778
-17. [51] Business Head - Marketing | The House of Abhinandan Lodha | Hybrid/Onsite Mumbai (Mumbai Metropolitan Region) | 2026-11-25 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4493086961
-18. [47] Chief Marketing Officer | jaro education | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494996698
-19. [46] Head of Demand Generation | Xoxoday | Hybrid Bengaluru/Pune (Bengaluru East, Karnataka, India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495025362
-20. [43] Head of Growth - Marketplace (Building construction materials) | Michael Page | Hybrid Bengaluru/Pune (Bengaluru East, Karnataka, India) | 2026-11-27 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495077976
-21. [43] Director - Marketing | upGrad | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-11-25 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494907607
-22. [43] Head of Marketing | D2C MedTech Portfolio Company | Peak XV Partners | Hybrid Bengaluru/Pune (Bangalore Urban, Karnataka, India) | 2026-11-25 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494900450
-23. [43] Head of Marketing | B2C Portfolio Company | Peak XV Partners | Hybrid Bengaluru/Pune (Bangalore Urban, Karnataka, India) | 2026-11-25 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494791922
-24. [43] Head of Performance Marketing | 21K School | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-11-25 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494935284
-25. [43] Head Enterprise Marketing | Ample | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-11-16 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4490603567
-26. [39] Chief Marketing Officer (CMO) | CloudThat | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-11-26 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4493836006
+1. [69] Director, Revenue Enablement | Tailscale | Remote-India (Remote (Anywhere in the World)) | 2026-11-28 | weworkremotely | https://weworkremotely.com/remote-jobs/tailscale-director-revenue-enablement
+   Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who
+2. [66] Head of Demand Generation | Giant Group | Remote-India (India) | 2026-12-01 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4496756128
+3. [66] Director, APAC Go-to-Market | Tailscale | Remote-India (Remote (Anywhere in the World)) | 2026-11-28 | weworkremotely | https://weworkremotely.com/remote-jobs/tailscale-director-apac-go-to-market
+   Headquarters: Remote (Singapore) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who ide
+4. [63] Head - Marketing | IIE Network | Remote-India (Remote) | 2026-12-01 | iimjobs | https://www.iimjobs.com/j/head-marketing-1748937
+5. [63] MARKETING DIRECTOR | Glassworks London | Remote-India (India) | 2026-11-30 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495992415
+6. [63] Head Digital Marketing | Techno Compass Consulting | Remote-India (India) | 2026-11-30 | jobspy:naukri | https://www.naukri.com/job-listings-head-digital-marketing-techno-compass-consulting-vadodara-7-to-12-years-170926009043
+7. [57] Head - Branding & Digital Marketing - IT | Careerist Management Consultants Pvt Ltd | Hybrid/Onsite Mumbai (Noida, Indore, Mumbai, MP) | 2026-12-02 | 50-80 LPA | iimjobs | https://www.iimjobs.com/j/head-branding-digital-marketing-it-1749421
+   Recruitment
+8. [57] Director, Demand Generation & ABM (B2B, US) | Pepper | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-30 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4495694684
+9. [54] Senior Vice President / Director - Marketing, Global Asset Management | Lighthouse Canton | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-12-01 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4496279132
+10. [54] Digital Acquisition Lead Analyst - Marketing & Campaign - Vice President | Citi | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-30 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4496245104
+11. [53] Director of Growth Marketing | Sievo | Remote (eligibility unclear) (Chicago) | 2026-11-30 | ashby:sievo | https://jobs.ashbyhq.com/Sievo/04f9d709-dbbe-430a-a64a-11ad716f2dc0
+12. [51] Head - Sales & Growth - Online Education | HR LOBBY | Hybrid/Onsite Mumbai (Mumbai) | 2026-12-01 | iimjobs | https://www.iimjobs.com/j/head-sales-growth-online-education-1749097
+13. [51] The House of Abhinandan Lodha - Business Head - Marketing - IIM/ISB/XLRI/SP Jain/MDI/FMS | Anika Industries | Hybrid/Onsite Mumbai (Mumbai) | 2026-12-01 | iimjobs | https://www.iimjobs.com/j/the-house-of-abhinandan-lodha-business-head-marketing-iimisbxlrisp-jainmdifms-1749027
+14. [51] Head - Marketing - Sports & Entertainment | VSquare Consultants | Hybrid/Onsite Mumbai (Mumbai) | 2026-11-30 | iimjobs | https://www.iimjobs.com/j/head-marketing-sports-entertainment-1748822
+15. [51] Head - Marketing - B2B Technology | ACH Management Consultants | Hybrid/Onsite Mumbai (Mumbai) | 2026-11-30 | iimjobs | https://www.iimjobs.com/j/head-marketing-b2b-technology-1748799
+   Recruitment
+16. [51] Titan - Head of Marketing | Titan | Hybrid/Onsite Mumbai (Mumbai) | 2026-11-30 | iimjobs | https://www.iimjobs.com/j/titan-head-of-marketing-1748777
+   Retail
+17. [51] Head of Marketing | Salt Oral Care | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-28 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494236890
+18. [47] Chief Marketing Officer | SocietyPitch | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-12-01 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494589770
+19. [47] Chief Marketing Officer | Vedanta Group | Hybrid/Onsite Mumbai (Mumbai, Maharashtra, India) | 2026-11-30 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4496313304
+20. [43] Growth Marketing Head - E-commerce & Digital | Ramraj Cotton | Hybrid Bengaluru/Pune (Tiruppur, Coimbatore, Bengaluru, India) | 2026-12-02 | jobspy:naukri | https://www.naukri.com/job-listings-growth-marketing-head-e-commerce-digital-ramraj-cotton-tiruppur-coimbatore-bengaluru-6-to-10-years-021226017112
+21. [43] Director - Growth | Pine Labs | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-12-01 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4494823782
+22. [43] Director Marketing | illumine | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-11-30 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4496324620
+23. [43] Head of Marketing | Spot Your Leaders & Consulting | Hybrid Bengaluru/Pune (Bengaluru, Karnataka, India) | 2026-11-30 | jobspy:linkedin | https://www.linkedin.com/jobs/view/4496339262
