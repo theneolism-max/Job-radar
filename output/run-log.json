@@ -1,38 +1,38 @@
 {
   "jobspy:linkedin": {
-    "fetched": 110,
-    "secs": 82
+    "fetched": 85,
+    "secs": 78
   },
   "jobspy:indeed": {
-    "fetched": 104,
+    "fetched": 125,
     "secs": 21
   },
   "jobspy:naukri": {
-    "fetched": 227,
-    "secs": 96
+    "fetched": 228,
+    "secs": 99
   },
   "iimjobs": {
     "fetched": 59,
-    "secs": 19
+    "secs": 14
   },
   "foundit": {
-    "fetched": 2,
-    "secs": 5
+    "fetched": 1,
+    "secs": 7
   },
   "instahyre": {
     "fetched": 40,
-    "secs": 121
+    "secs": 118
   },
   "wellfound": {
-    "fetched": 16,
-    "secs": 39
+    "fetched": 13,
+    "secs": 125
   },
   "yc_startups": {
-    "fetched": 27,
-    "secs": 32
+    "fetched": 19,
+    "secs": 31
   },
   "himalayas": {
-    "fetched": 45,
+    "fetched": 44,
     "secs": 4
   },
   "jobicy": {
@@ -40,34 +40,34 @@
     "secs": 0
   },
   "remotive": {
-    "fetched": 15,
+    "fetched": 13,
     "secs": 0
   },
   "remoteok": {
-    "fetched": 99,
+    "fetched": 98,
     "secs": 1
   },
   "weworkremotely": {
-    "fetched": 572,
+    "fetched": 598,
     "secs": 0
   },
   "watchlist_boards": {
-    "fetched": 2557,
+    "fetched": 2523,
     "secs": 8
   },
   "_summary": {
-    "date": "2026-12-09",
-    "fetched": 3973,
-    "passed": 60,
-    "new": 11,
-    "shortlisted": 11,
+    "date": "2026-12-12",
+    "fetched": 3946,
+    "passed": 55,
+    "new": 19,
+    "shortlisted": 19,
     "rejected_by": {
-      "location": 34,
-      "title": 3771,
-      "too_old": 45,
-      "specialist": 11,
-      "title_excluded": 10,
-      "below_floor": 18
+      "title": 3770,
+      "location": 30,
+      "specialist": 10,
+      "below_floor": 22,
+      "title_excluded": 6,
+      "too_old": 38
     }
   }
 }
